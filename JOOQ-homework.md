@@ -11,7 +11,7 @@ We address the following questions
 
 * Internally, how SQL queries are eventually executed by JOOQ? 
 * In addition to writing SQL queries, what is the effort needed for executing SQL queries? (e.g., database setup? configuration file? mapping object/database?)
-* How the API is implemented? (e.g., design patterns)
+* How the fluent API is implemented? (e.g., design patterns)
 * What are the strange syntactical constructs (if any) of JOOQ (in comparison to pure SQL)? 
 * What are the typical complains of JOOQ users? 
 * Is it possible to translate any SQL query into JOOQ? Is full SQL supported? What subset of SQL is supported? 
