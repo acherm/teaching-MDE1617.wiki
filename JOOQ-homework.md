@@ -7,7 +7,7 @@ JOOQ provides a fluent API that allows developers to write SQL queries in Java.
 The goal of this page is to document and investigate some properties of JOOQ. 
 Students at University of Rennes 1 (France) collaboratively edited the page.
 
-We have tried to address the following questions
+We address the following questions
 
 * Internally, how SQL queries are eventually executed by JOOQ? 
 * In addition to writing SQL queries, what is the effort needed for executing SQL queries? (e.g., database setup? configuration file? mapping object/database?)
